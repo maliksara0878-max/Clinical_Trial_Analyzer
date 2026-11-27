@@ -1,0 +1,12 @@
+,Missing_Count,Missing_Percentage
+patient_id,0,0.0
+treatment_group,0,0.0
+age,0,0.0
+sex,0,0.0
+baseline_score,0,0.0
+week4_score,13,6.5
+week8_score,13,6.5
+week12_score,13,6.5
+dropout,0,0.0
+dropout_reason,187,93.5
+week12_change,13,6.5

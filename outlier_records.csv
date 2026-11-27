@@ -1,0 +1,4 @@
+patient_id,treatment_group,age,sex,baseline_score,week4_score,week8_score,week12_score,dropout,dropout_reason,week12_change,Outlier_Column
+P0046,Drug,55,Female,151.95,144.39,151.1,133.87,False,,-18.08,baseline_score
+P0071,Placebo,46,Female,40.71,41.13,35.32,42.09,False,,1.38,baseline_score
+P0198,Drug,42,Male,150.99,159.1,143.5,141.05,False,,-9.94,baseline_score
